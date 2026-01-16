@@ -23,7 +23,8 @@ exports.createOrder = async (req, res, next) => {
 
         res.status(200).json({
             success: true,
-            order
+            order,
+            key: process.env.RAZORPAY_KEY_ID // Send public key to frontend
         });
     } catch (error) {
         console.error("Razorpay Order Error:", error);
