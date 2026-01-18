@@ -29,7 +29,7 @@ app.use('/uploads', express.static(path.join(__dirname, 'uploads')));
 // Routes
 const authRoutes = require('./routes/authRoutes');
 const resumeRoutes = require('./routes/resumeRoutes');
-const jobRoutes = require('./routes/jobRoutes');
+// jobRoutes removed
 const studyRoutes = require('./routes/studyRoutes');
 const examRoutes = require('./routes/examRoutes');
 const dashboardRoutes = require('./routes/dashboardRoutes');
@@ -41,7 +41,7 @@ const paymentRoutes = require('./routes/paymentRoutes');
 // Mount routers
 app.use('/api/auth', authRoutes);
 app.use('/api/resume', resumeRoutes);
-app.use('/api/jobs', jobRoutes);
+// app.use('/api/jobs', jobRoutes);
 app.use('/api/study', studyRoutes);
 app.use('/api/exam', examRoutes);
 app.use('/api/dashboard', dashboardRoutes);
